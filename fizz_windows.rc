@@ -1,0 +1,5 @@
+// Windows resource file for Fizz executable icon
+// Compile with: windres -o fizz_windows.syso fizz_windows.rc
+
+#define IDI_ICON1 101
+IDI_ICON1 ICON "assets/icon.ico"

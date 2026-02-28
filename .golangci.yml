@@ -1,0 +1,76 @@
+version: "2"
+run:
+  relative-path-mode: wd
+linters:
+  default: standard
+  enable:
+    - asciicheck
+    - dogsled
+    - dupword
+    - errname
+    - forcetypeassert
+    - godot
+    - lll
+    - misspell
+    - nakedret
+    - nilerr
+    - nolintlint
+    - nonamedreturns
+    - perfsprint
+    - prealloc
+    - reassign
+    - sqlclosecheck
+    - unconvert
+    - wastedassign
+    - whitespace
+    # - dupl
+    # - goconst
+    # - godox
+    # - wrapcheck
+    - mnd
+  settings:
+    mnd:
+      ignored-numbers:
+        - 2
+      ignored-functions:
+        - strings.SplitN
+        - time.NewTicker
+        - make
+        - context.WithTimeout
+        - envInt
+        - envFloat
+        - rate.Limit
+        - xproto.GetProperty
+    lll:
+      line-length: 120
+    # goconst:
+    #   ignore-strings:
+    #     - "browser"
+    #     - "shift+tab"
+    # godox:
+    #   keywords:
+    #     - TODO
+    #     - BUG
+    #     - FIXME
+    #     - NOTE
+    #     - OPTIMIZE
+    #     - HACK
+    #     - CONSIDER
+  exclusions:
+    generated: lax
+    presets:
+      - comments
+      - common-false-positives
+      - legacy
+      - std-error-handling
+    paths:
+      - third_party$
+      - builtin$
+      - examples$
+formatters:
+  exclusions:
+    generated: lax
+    paths:
+      - third_party$
+      - builtin$
+      - examples$

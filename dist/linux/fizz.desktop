@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Fizz
+Comment=Emoji Reactions
+Exec=fizz
+Icon=fizz
+Type=Application
+Categories=Utility;
+StartupNotify=false
